@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Task 2 </title>
+
+<style>
+/* 1. p.para1, p#para1, #para1 p */
+p span{
+    font-size: 20px;
+    font-weight:bold;
+}
+
+p.para1 {
+  color: blue;
+  font-size: 20px;
+}
+
+#para2 {
+  color: green;
+  font-size: 20px;
+}
+
+/* 2. div span vs div > span */
+
+div span {
+  background-color: yellow;
+}
+
+div > span {
+  font-size: 24px;
+  border: 2px solid black;
+}
+
+/* 3. !important */
+
+.imp {
+  background-color: tomato !important;
+}
+
+/* 4. ::before & ::after */
+
+.name::before {
+  content: "Dr ";
+  color: red;
+}
+
+.name::after {
+  content: " MD";
+  color: green;
+}
+
+/* 5. Anchor pseudo classes */
+
+a:link {
+  color: green;
+}
+
+a:visited {
+  color: red;
+}
+
+a:hover {
+  color: blueviolet;
+}
+
+a:active {
+  color: brown;
+}
+</style>
+</head>
+
+<body>
+
+<p><span>1. Selector Difference</span></p>
+<p class="para1">This is para1</p>
+<p id="para2">This is para2</p>
+
+<hr>
+
+<h2>2. div span vs div > span</h2>
+<div>
+  <span>Direct child span</span>
+  <p>This is <span>nested span</span></p>
+</div>
+
+<hr>
+
+<h2>3. !important</h2>
+<p class="imp" style="background-color: lightblue;">
+  This text uses !important
+</p>
+
+<hr>
+
+<h2>4. ::before & ::after</h2>
+<p class="name">Lekha</p>
+
+<hr>
+
+<h2>5. Anchor States</h2>
+<a href="#p1">Click this link</a>
+<p>
+    <div style="border: 5px solid black;margin:40px;height:100px;width:300px;background-color: aqua;margin-top: 300px;">
+    <p id="p1" style="font-size: large;">this is Anchor States</p>
+    </div>
+</p>
+
+</body>
+</html>
